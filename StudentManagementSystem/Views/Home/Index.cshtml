@@ -1,0 +1,53 @@
+﻿@{
+    ViewData["Title"] = "Dashboard";
+}
+
+<div class="container mt-5">
+    <div class="text-center mb-5">
+        <h1 class="display-4 fw-bold text-primary">University Admin Portal</h1>
+        <p class="lead text-muted">Welcome back, @User.Identity.Name!</p>
+    </div>
+
+    <div class="row justify-content-center">
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg h-100 border-0">
+                <div class="card-body text-center p-5 bg-light rounded">
+                    <h2 class="display-1 text-primary mb-3">👨‍🎓</h2>
+                    <h3 class="card-title">Students</h3>
+                    <p class="card-text text-muted">View, add or edit student profiles.</p>
+                    <a asp-controller="Students" asp-action="Index" class="btn btn-primary btn-lg w-100 mt-3">
+                        Manage Students
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg h-100 border-0">
+                <div class="card-body text-center p-5 bg-light rounded">
+                    <h2 class="display-1 text-success mb-3">📚</h2>
+                    <h3 class="card-title">Courses</h3>
+                    <p class="card-text text-muted">Manage subjects and credit hours.</p>
+                    <a asp-controller="Courses" asp-action="Index" class="btn btn-success btn-lg w-100 mt-3">
+                        Manage Courses
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 mb-4">
+            <div class="card shadow-lg h-100 border-0">
+                <div class="card-body text-center p-5 bg-light rounded">
+                    <h2 class="display-1 text-warning mb-3">📝</h2>
+                    <h3 class="card-title">Enrollments</h3>
+                    <p class="card-text text-muted">Assign students to courses.</p>
+                    <a asp-controller="Enrollments" asp-action="Index" class="btn btn-warning btn-lg w-100 mt-3 text-dark">
+                        Manage Enrollments
+                    </a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

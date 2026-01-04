@@ -1,0 +1,14 @@
+# Visual Studio / ASP.NET
+.vs/
+bin/
+obj/
+**/obj/
+**/bin/
+**/PubTmp/
+
+# Publish output
+Release/
+Debug/
+
+# Logs
+*.log
